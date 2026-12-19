@@ -153,7 +153,7 @@ Marshall, John and Stephen D. Fisher. 2015. [Economic Globalization and Declinin
 
 ## Education, political preferences, and voting behavior
 
-Marshall, John. 2019. [The anti-Democrat diploma: How high school education decreases support for the Democratic party](https://onlinelibrary.wiley.com/doi/full/10.1111/ajps.12409). <i><b>American Journal of Political Science</b></i> 61(1):67-83. \[[preprint](../files/anti_democrat_diploma.pdf), [replication](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GPRVC6)\]
+Marshall, John. 2019. [The anti-Democrat diploma: How high school education decreases support for the Democratic party](https://onlinelibrary.wiley.com/doi/full/10.1111/ajps.12409). <i><b>American Journal of Political Science</b></i> 61(1):67-83. \[[preprint](../files/anti_democrat_diploma.pdf), [replication](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/GPRVC6), [more efficient TSIV estimator](https://arxiv.org/abs/2606.20240)\]
 <div style="margin-left: 30px; margin-top: -18px; margin-bottom: 12px;">
   <details>
   <summary><i>Abstract</i></summary>
