@@ -11,4 +11,4 @@ Before joining Columbia, I received a PhD in Government at Harvard in 2016, an M
 
 In my spare time I play and watch football and try to explore the world. I am still hoping [Watford FC](https://www.watfordfc.com/) will return to (relative) greatness (latest: this isn't progressing well). 
 
-My partner Rakeen Mabud is a consultant working on economic policy and building a healthier democracy. You should check out her important work! My young daughter is more focused on running whenever she can.
+My partner Rakeen Mabud is an independent consultant working on economic policy and building a healthier democracy. You should check out her important work! My young daughter is more focused on running whenever she can.
